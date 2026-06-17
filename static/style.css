@@ -1,0 +1,157 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 30px;
+    color: #1f2937;
+}
+
+/* Main white card */
+.container {
+    max-width: 650px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* Curious Bear mascot */
+img.mascot,
+img.bear-image {
+    display: block;
+    width: 120px !important;
+    max-width: 120px !important;
+    height: auto !important;
+    margin: 0 auto 18px auto;
+    border-radius: 18px;
+}
+
+/* Title */
+h1 {
+    font-size: 30px;
+    margin: 0 0 10px 0;
+    color: #1f2937;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 16px;
+    color: #4b5563;
+    margin-bottom: 18px;
+}
+
+/* Disclaimer box */
+.disclaimer {
+    background-color: #fff7ed;
+    color: #9a3412;
+    padding: 10px 14px;
+    border-radius: 10px;
+    margin-bottom: 24px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Form area */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    text-align: left;
+    margin-top: 10px;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    font-size: 15px;
+    color: #374151;
+}
+
+/* Input boxes */
+input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+/* Input focus effect */
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Predict button */
+button {
+    margin-top: 10px;
+    padding: 13px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Button hover */
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Result box */
+.result-box {
+    margin-top: 24px;
+    padding: 18px;
+    background-color: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* Result heading */
+.result-box h2 {
+    margin-top: 0;
+    color: #166534;
+}
+
+/* Prediction text */
+.prediction {
+    font-size: 24px;
+    font-weight: bold;
+    color: #166534;
+    margin-bottom: 8px;
+}
+
+/* Confidence text */
+.confidence {
+    font-size: 16px;
+    color: #374151;
+}
+
+/* Mobile-friendly layout */
+@media (max-width: 600px) {
+    body {
+        padding: 16px;
+    }
+
+    .container {
+        padding: 22px;
+    }
+
+    img.mascot,
+    img.bear-image {
+        width: 120px !important;
+        max-width: 120px !important;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
